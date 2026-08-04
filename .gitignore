@@ -1,0 +1,9 @@
+# cargo build
+/target
+
+# in/out
+/files
+/sauced
+
+# macos
+.DS_Store
